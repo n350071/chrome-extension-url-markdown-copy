@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Screenshot</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      width: 1280px;
+      height: 800px;
+      background: #f0f4f8;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .title {
+      font-size: 48px;
+      font-weight: 700;
+      color: #1a365d;
+      margin-bottom: 12px;
+    }
+    .subtitle {
+      font-size: 22px;
+      color: #4a5568;
+      margin-bottom: 60px;
+    }
+
+    .demo {
+      display: flex;
+      align-items: center;
+      gap: 48px;
+    }
+
+    .step {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+    .step-label {
+      font-size: 16px;
+      font-weight: 600;
+      color: #718096;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .browser-bar {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+      width: 480px;
+      overflow: hidden;
+    }
+    .bar-top {
+      background: #e2e8f0;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .dot { width: 12px; height: 12px; border-radius: 50%; }
+    .dot-r { background: #fc8181; }
+    .dot-y { background: #f6e05e; }
+    .dot-g { background: #68d391; }
+    .url-bar {
+      flex: 1;
+      background: #fff;
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-size: 13px;
+      color: #4a5568;
+      margin-left: 8px;
+    }
+    .page-content {
+      padding: 24px;
+      min-height: 120px;
+    }
+    .page-title {
+      font-size: 18px;
+      font-weight: 600;
+      color: #2d3748;
+    }
+    .page-text {
+      font-size: 14px;
+      color: #718096;
+      margin-top: 8px;
+    }
+
+    .popup-container {
+      position: relative;
+    }
+    .popup {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+      padding: 14px 20px;
+      text-align: center;
+      width: 200px;
+    }
+    .popup-text {
+      font-size: 16px;
+      color: #38a169;
+      font-weight: 600;
+    }
+
+    .arrow {
+      font-size: 64px;
+      color: #4A90D9;
+      line-height: 1;
+    }
+
+    .result-box {
+      background: #1a202c;
+      border-radius: 12px;
+      padding: 24px 32px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+    }
+    .result-label {
+      font-size: 12px;
+      color: #a0aec0;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .result-text {
+      font-size: 18px;
+      color: #68d391;
+      font-family: "SF Mono", "Fira Code", monospace;
+    }
+  </style>
+</head>
+<body>
+  <div class="title">URL Markdown Copy</div>
+  <div class="subtitle">One click to copy any page as a Markdown link</div>
+
+  <div class="demo">
+    <div class="step">
+      <div class="step-label">1. Click the icon</div>
+      <div class="browser-bar">
+        <div class="bar-top">
+          <div class="dot dot-r"></div>
+          <div class="dot dot-y"></div>
+          <div class="dot dot-g"></div>
+          <div class="url-bar">example.com/awesome-article</div>
+        </div>
+        <div class="page-content">
+          <div class="page-title">My Awesome Article</div>
+          <div class="page-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit...</div>
+        </div>
+      </div>
+      <div class="popup-container">
+        <div class="popup">
+          <div class="popup-text">Copied!</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="arrow">→</div>
+
+    <div class="step">
+      <div class="step-label">2. Paste anywhere</div>
+      <div class="result-box">
+        <div class="result-label">Clipboard</div>
+        <div class="result-text">[My Awesome Article](https://example.com/awesome-article)</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
